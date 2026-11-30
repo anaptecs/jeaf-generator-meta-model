@@ -3,7 +3,7 @@
 	<name>jeaf-meta-model-templates</name>
 	<comment></comment>
 	<projects>
-		<project>jeaf-generator-oaw</project>
+		<project>jeaf-generator-templates</project>
 	</projects>
 	<buildSpec>
 		<buildCommand>
